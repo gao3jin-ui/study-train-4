@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; media-src data: blob:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; frame-src 'self' blob:; connect-src 'self'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>四上 · 学习专列</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{background:#eff7f3;background-image:linear-gradient(#146f620e 1px,transparent 1px),linear-gradient(90deg,#146f620e 1px,transparent 1px);background-size:26px 26px;font:16px/1.6 -apple-system,"PingFang SC","Microsoft Yahei",sans-serif;color:#163f4c;margin:0}
+button,input,a{font:inherit}button,a{font-size:15px;cursor:pointer;border:0;border-radius:10px;font-weight:650;padding:.7em 1em;text-decoration:none;background:#174652;color:white}button:hover,a:hover{filter:brightness(1.14)}:focus-visible{outline:3px solid #da9400;outline-offset:2px}[hidden]{display:none!important}
+#entrance{display:grid;min-height:96vh;min-height:96svh;place-items:center;padding:18px}
+#ticket{background:#fffef9;max-width:450px;width:100%;border-radius:23px;border:1px solid #bad5cb;box-shadow:0 8px 0 #d4e7dd;overflow:hidden}
+.scene{width:100%;display:block}.body{padding:21px clamp(18px,6vw,34px) 24px}
+.sub{display:flex;gap:10px;align-items:center;color:#07655b;font-weight:700;font-size:14px;letter-spacing:2px}
+.sub i{width:8px;height:8px;background:#ffca46;border:1.6px solid #23494b;border-radius:50%;display:block}.sub span{height:2px;flex:1;background:#164654;margin:0 -11px}
+h1{font:900 34px/1.3 "Songti SC",STSong,serif;margin:10px 0 4px}p{margin:6px 0 18px}
+label{font-weight:600;font-size:15px}input{width:100%;border:1.5px solid #99bcb7;background:white;border-radius:10px;padding:11px;margin:6px 0 12px;color:#173e45}
+#go{font-size:17px;width:100%;display:flex;justify-content:space-between}#go span{color:#ffce52}#foot{font-size:13px;margin:14px 0 0;color:#537074}
+#error{color:#963c21;margin:0;min-height:0;font-size:14px}#error:not(:empty){padding-top:10px}#room{display:flex;height:100vh;height:100dvh;flex-direction:column}header{display:flex;align-items:center;gap:12px;flex:none;color:white;background:#173e49;padding:4px max(8px,env(safe-area-inset-right)) 4px max(8px,env(safe-area-inset-left));font-size:14px}
+header button{background:#285663;padding:6px 12px;color:white;font-size:14px}#home{background:#ffe28c;color:#153d43}#exit{margin-left:auto}#seat{color:#c0e5df}#location{font-weight:700}
+#stage{flex:1;min-height:0;position:relative}iframe{height:100%;width:100%;border:0;display:block}
+#wash{display:grid;place-items:center;inset:0;position:absolute;background:#eff7f3de;z-index:4}#wash div{max-width:min(90%,420px);background:#fff;border-radius:16px;text-align:center;padding:20px 26px;box-shadow:0 8px 30px #18474c18}#loading{margin:0}#retry{margin-top:14px}
+dialog{width:min(420px,93%);border:0;border-radius:18px;padding:22px;color:#163f4c;background:#fffef9}dialog::backdrop{background:#0e2d39a3}dialog b{font-size:19px}dialog p{font-size:14px}dialog footer{display:flex;flex-wrap:wrap;gap:9px}#savePdf{background:#07655b}#dismiss{background:#e4f0ed;color:#174652}
+@media(max-width:420px){header{gap:8px}header button{padding:7px 10px}#location{font-size:13px}h1{font-size:30px}.body{padding-top:16px}}
+@media print{header,#wash,dialog{display:none!important}}
+</style></head><body>
+<div id="entrance"><main id="ticket">
+<svg class="scene" viewBox="0 0 450 150" role="img" aria-label="一列小火车正越过山坡">
+<rect width="450" height="150" fill="#c6eee9"/><circle cx="364" cy="51" r="30" fill="#ffcb57"/>
+<path fill="#fffdf1" d="M10 48q1-13 18-12q11-28 37-8q18-5 24 11q14 0 13 9M202 31q2-8 14-9q13-18 29-1q16-1 18 10"/>
+<path fill="#77bca4" d="M0 122L93 57Q110 45 128 57L209 116L298 66Q322 51 338 58L450 107V150H0Z"/>
+<path fill="#399481" d="M0 96Q80 67 191 119Q299 145 450 58V150H0Z"/>
+<path stroke="#183f4e" stroke-width="5" d="M-10 128H460"/><path stroke="#ffe6a3" stroke-width="9" stroke-dasharray="5 9" d="M0 136H455"/>
+<g stroke="#183f4e" stroke-width="3.5" stroke-linejoin="round"><path d="M45 111H387" stroke-width="6"/>
+<path d="M41 76H142V115H41ZM153 76H254V115H153Z" fill="#fff3cd"/><path d="M39 76V70H144V76ZM151 76V70H256V76Z" fill="#e9884d"/>
+<path fill="#ffcc58" d="M268 115V62H320V84H363Q379 84 379 101V115Z"/><path fill="#e17b4f" d="M263 62V55H325V62ZM346 84L342 65H363L360 84ZM378 103L393 116H378Z"/>
+<path fill="#effdff" d="M280 72H305V93H280ZM52 84H72V99H52ZM81 84H101V99H81ZM110 84H130V99H110ZM164 84H184V99H164ZM193 84H213V99H193ZM222 84H242V99H222Z"/>
+<path fill="none" d="M330 93H362M330 100H362"/><g fill="#f59a59"><circle cx="61" cy="117" r="9"/><circle cx="124" cy="117" r="9"/><circle cx="173" cy="117" r="9"/><circle cx="236" cy="117" r="9"/><circle cx="291" cy="112" r="14"/><circle cx="352" cy="115" r="11"/></g></g>
+<g fill="#fffef8"><circle cx="349" cy="53" r="6"/><circle cx="335" cy="39" r="9"/><circle cx="313" cy="29" r="12"/></g>
+</svg>
+<div class="body"><div class="sub">四年级上册<i></i><span></span><i></i><span></span><i></i></div>
+<h1>欢迎乘坐学习专列</h1><p>一张卡，畅游语文、数学和英语。</p>
+<form id="gate"><label for="code">学习码</label><input id="code" type="password" placeholder="粘贴学习码或专属链接" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" required>
+<button id="go" type="submit">进入三科首页<span>→</span></button></form>
+<p id="error" role="alert"></p><p id="foot">也可以直接扫描邀请卡。请保管好自己的卡，换设备后需要再次使用。</p><noscript>请在支持 JavaScript 的浏览器中打开。</noscript></div></main></div>
+<div id="room" hidden><header><button id="home">← 三科首页</button><span id="location">三科首页</span><span id="seat"></span><button id="exit">退出</button></header>
+<div id="stage"><div id="wash" role="status" hidden><div><p id="loading"></p><button id="retry" hidden>重新打开</button></div></div></div>
+</div>
+<dialog id="pdf"><b id="filename"></b><p>在新窗口打开后，可以查看或打印。手机浏览器无法预览时，请保存到设备上查看。</p><footer><a id="preview" rel="noopener noreferrer" target="_blank">打开 PDF</a><a id="savePdf">保存 PDF</a><button id="dismiss">关闭</button></footer></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),utf=new TextEncoder(),txt=new TextDecoder(),from64=s=>Uint8Array.from(atob(s),ch=>ch.charCodeAt(0)),slots=["5Cm0GfFA2FY+TFVnrkBnmQ9XcWbC3/uMNWQ1MVH0hdJRuMjvMqf3Fs4q5gwstElRLf8RlKnUEPZMnFHNSpNBIVN4KBoQaMUtjqdkIs8EOfkpxWU92iePPKvSDw==","WFi58Lvjem9jgz02iXDswPqsQQyJzLHtyJKXKX/ovx7mWUxhF1SrHOuPWDdB3hXZvxGovoOtv71BLnryG4yDtyU+4vOJY3KirYOrmOWyLkbJOzpWn4cJJR6X9g==","UpwLYxTMbpS0ECjHH6sA0Iqa6tnJ0kCFbB6oYx+DOD7WYZI3qxXPXFQXuD5as5CgvV7hDIekt0tOPEc+vs9daUANdhalmZjFSnvDxeyorOloFRKyCDl89i1qzQ==","jF0uJvGVFWzY20ZDFK+6IO7ekz1fE/7aTy1XkMQX9VM447tKcaQUwghSnwrxJE3uh1efBP8ToobwHVZqwWEPuwq03577Rp37CFQTgdXMdfgUpF6N9mNBfxHO6g==","Ll7loUIg9epyQZEO/XQ5zKCUL4XdQqOIOiOKjkBK3vGrrLdzg6QoidHz5YsOQQa7/CKA051aRDzArB3eWVD0IRPcRlWUZEZ+gBKS+KEoVkC4Q5/in5YT+u9/zw=="],menu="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";
+const loadKey=bytes=>crypto.subtle.importKey('raw',bytes,'AES-GCM',false,['decrypt']);
+const unlock=(k,data,id)=>crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(0,12),additionalData:utf.encode(id)},k,data.slice(12));
+let secret,items,number,frame,rev=0,current=0,tempURL,hubPos=0,job;
+const bag='studyTrain.pass.4.2026';
+let cache=new Map();
+async function enter(raw){
+ const code=raw.trim().split('#').pop().trim();
+ if(!crypto.subtle){$('error').textContent='请用最新版 Safari、Chrome 或 Edge 打开完整的 https 链接。';return}
+ if(!/^[A-Za-z0-9_-]{22}$/.test(code)){$('error').textContent='学习码需要 22 个字符，也可以粘贴完整的专属链接。';return}
+ $('go').disabled=true;$('error').textContent='正在验票…';
+ try{
+  const k=await loadKey(await crypto.subtle.digest('SHA-256',utf.encode('train4:'+code)));
+  let seat;
+  for(const box of slots){try{seat=JSON.parse(txt.decode(await unlock(k,from64(box),'seat')));break}catch{}}
+  if(!seat){$('error').textContent='学习码不匹配。请重新复制，或扫描卡上的二维码。';return}
+  secret=await loadKey(from64(seat.k));number=String(seat.number).padStart(2,'0');
+  items=JSON.parse(txt.decode(await unlock(secret,from64(menu),'menu')));
+  try{sessionStorage.setItem(bag,code)}catch{}
+  $('seat').textContent=number+' 号';$('code').value='';$('error').textContent='';
+  $('entrance').hidden=true;$('room').hidden=false;
+  show(0,false,false);
+ }catch{$('error').textContent='验票未完成，请换用系统浏览器重新打开邀请链接。'}
+ finally{$('go').disabled=false}
+}
+async function loadFile(i,token){
+ if(cache.has(i))return cache.get(i)
+ const item=items[i]
+ for(let t=0;t<3;t++){
+  if(token!==rev)throw Error('cancelled')
+  const stop=new AbortController();job=stop;
+  const timer=setTimeout(()=>stop.abort(),i===3?50000:18000)
+  try{
+   const res=await fetch('./files/'+item.asset,{credentials:'omit',signal:stop.signal})
+   if(!res.ok)throw Error('not available')
+   const data=new Uint8Array(await res.arrayBuffer())
+   const bytes=await unlock(secret,data,'unit:'+i)
+   if(!item.pdf&&token===rev)cache.set(i,bytes)
+   return bytes
+  }catch(err){if(t===2)throw err;await new Promise(resolve=>setTimeout(resolve,450))}
+  finally{clearTimeout(timer);if(job===stop)job=null}
+ }
+}
+async function show(i,water=false,record=true){
+ if(!items||!items[i])return
+ const item=items[i],token=++rev;job?.abort();
+ $('wash').hidden=false;$('retry').hidden=true;$('loading').textContent=i===3?'正在打开英语伴读，首次会加载录音…':'正在打开'+(item.pdf?'练习材料':item.title)+'…';
+ try{
+  const bytes=await loadFile(i,token)
+  if(token!==rev)return
+  if(item.pdf){
+   if(tempURL)URL.revokeObjectURL(tempURL)
+   tempURL=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}))
+   $('filename').textContent=item.file.replace(/\.pdf$/i,'')
+   $('preview').href=$('savePdf').href=tempURL;$('savePdf').download=item.file;
+   $('wash').hidden=true;$('pdf').showModal()
+   return
+  }
+  if(frame&&current===0)hubPos=frame.contentWindow.scrollY
+  if(record&&current===0&&i!==0)history.pushState({course:true},'',location.pathname)
+  let source=txt.decode(bytes).replaceAll('grade4.2026.','study4.'+number+'.grade4.2026.').replaceAll('family.english.ntg1.learn.v1','study4.'+number+'.english.v1')
+  if(water&&i===2)source=source.replace('window.studyWater','true')
+  let f=document.createElement('iframe');f.title=item.title;f.id='reader';f.allow='autoplay';
+  f.onload=()=>{
+   if(token!==rev||frame!==f)return
+   const doc=f.contentDocument;
+   if(i===0){
+    doc.addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(!a)return;e.preventDefault();show(+a.dataset.go,a.dataset.water==='1')});
+    f.contentWindow.scrollTo(0,hubPos)
+   }
+   $('wash').hidden=true
+  }
+  f.srcdoc=source
+  frame?.remove();frame=f;current=i;
+  $('home').hidden=i===0;$('location').textContent=item.title;document.title=item.title+' · 学习专列';
+  $('stage').append(f);
+ }catch{
+  if(token!==rev)return
+  $('loading').textContent='这次加载没有完成。请检查网络，再试一次。';$('retry').hidden=false;
+  $('retry').onclick=()=>show(i,water,record)
+  $('home').hidden=false;
+ }
+}
+$('gate').onsubmit=e=>{e.preventDefault();enter($('code').value)}
+$('dismiss').onclick=()=>$('pdf').close()
+$('home').onclick=()=>{if(history.state?.course)history.back();else show(0,false,false)}
+$('exit').onclick=()=>{try{sessionStorage.removeItem(bag)}catch{};location.replace(location.pathname)}
+window.addEventListener('popstate',()=>{if(items)show(0,false,false)})
+function start(){
+ let pass=location.hash.slice(1)
+ if(pass){history.replaceState(null,'',location.pathname);try{sessionStorage.removeItem(bag)}catch{}}
+ else{try{pass=sessionStorage.getItem(bag)}catch{}}
+ if(pass)enter(pass)
+}
+window.addEventListener('hashchange',start);start()
+</script></body></html>
