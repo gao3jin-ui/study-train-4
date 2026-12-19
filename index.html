@@ -4,8 +4,15 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; media-src data: blob:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; frame-src 'self' blob:; connect-src 'self'; object-src 'none'; form-action 'none'; base-uri 'none'">
-<title>四上 · 学习专列</title>
-<link rel="icon" href="data:,">
+<title>学习专列</title>
+<meta name="apple-mobile-web-app-title" content="学习专列">
+<meta name="application-name" content="学习专列">
+<link rel="icon" type="image/png" sizes="32x32" href="./train-v1-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./train-v1-192.png">
+<link rel="apple-touch-icon" type="image/png" sizes="120x120" href="./train-v1-120.png">
+<link rel="apple-touch-icon" type="image/png" sizes="152x152" href="./train-v1-152.png">
+<link rel="apple-touch-icon" type="image/png" sizes="167x167" href="./train-v1-167.png">
+<link rel="apple-touch-icon" type="image/png" sizes="180x180" href="./apple-touch-icon.png">
 <style>
 *{box-sizing:border-box}body{background:#eff7f3;background-image:linear-gradient(#146f620e 1px,transparent 1px),linear-gradient(90deg,#146f620e 1px,transparent 1px);background-size:26px 26px;font:16px/1.6 -apple-system,"PingFang SC","Microsoft Yahei",sans-serif;color:#163f4c;margin:0}
 button,input,a{font:inherit}button,a{font-size:15px;cursor:pointer;border:0;border-radius:10px;font-weight:650;padding:.7em 1em;text-decoration:none;background:#174652;color:white}button:hover,a:hover{filter:brightness(1.14)}:focus-visible{outline:3px solid #da9400;outline-offset:2px}[hidden]{display:none!important}
@@ -250,7 +257,7 @@ async function show(i,water=false,record=true,practiceId=null){
   }
   f.srcdoc=source
   frame?.remove();frame=f;current=i;
-  document.querySelector('header').hidden=i===0;$('location').textContent=item.title;document.title=item.title+' · 学习专列';
+  document.querySelector('header').hidden=i===0;$('location').textContent=item.title;document.title=i===0?'学习专列':item.title+' · 学习专列';
   $('stage').append(f);
  }catch{
   if(token!==rev)return
